@@ -4,7 +4,7 @@ title: Strata Pulse for Android — Privacy Policy
 
 # Strata Pulse for Android — Privacy Policy
 
-*Last updated: 14 November 2026*
+*Last updated: 28 November 2026*
 
 Strata Pulse for Android is an app for exploring earthquakes alongside space
 weather and the Earth's magnetic field, on a 3D globe. It is built by Todd
@@ -44,6 +44,20 @@ and version. Their own privacy policies govern what they do with it.
 - **Space weather** (aurora, ionosphere, solar wind, the Dst index): NOAA's
   Space Weather Prediction Center (services.swpc.noaa.gov).
 - **The Kp index:** GFZ Helmholtz Centre for Geosciences (kp.gfz.de).
+- **Solar flares and CME arrivals**, only while the Timeline is open or one
+  of those layers is switched on: NASA's Community Coordinated Modeling
+  Center (ccmc.gsfc.nasa.gov).
+- **Magnetometers**, only while that layer is switched on: the U.S.
+  Geological Survey's Geomagnetism Program (geomag.usgs.gov).
+- **Weather radar and clouds**, only while the radar is switched on:
+  LibreWXR (api.librewxr.net), an independent open-source project that
+  combines national weather radars and NOAA satellite rain into one picture,
+  served through Cloudflare; NOAA's nowCOAST (nowcoast.noaa.gov) for the
+  satellite cloud picture; the Japan Meteorological Agency (www.jma.go.jp)
+  for Himawari satellite clouds and, if LibreWXR can't be reached, Japan's
+  radar; and, in that case too, Environment and Climate Change Canada
+  (geo.weather.gc.ca) for North America's radar. Radar and cloud requests
+  name the part of the globe on screen, which is not your phone's location.
 - **The maps:** OpenFreeMap (tiles.openfreemap.org), which serves OpenStreetMap
   data, for the Basic map; and NOAA's National Centers for Environmental
   Information (gis.ngdc.noaa.gov) for the Relief map. Map requests name the
