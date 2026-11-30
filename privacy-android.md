@@ -4,7 +4,7 @@ title: Strata Pulse for Android — Privacy Policy
 
 # Strata Pulse for Android — Privacy Policy
 
-*Last updated: 28 November 2026*
+*Last updated: 30 November 2026*
 
 Strata Pulse for Android is an app for exploring earthquakes alongside space
 weather and the Earth's magnetic field, on a 3D globe. It is built by Todd
@@ -52,12 +52,15 @@ and version. Their own privacy policies govern what they do with it.
 - **Weather radar and clouds**, only while the radar is switched on:
   LibreWXR (api.librewxr.net), an independent open-source project that
   combines national weather radars and NOAA satellite rain into one picture,
-  served through Cloudflare; NOAA's nowCOAST (nowcoast.noaa.gov) for the
-  satellite cloud picture; the Japan Meteorological Agency (www.jma.go.jp)
-  for Himawari satellite clouds and, if LibreWXR can't be reached, Japan's
-  radar; and, in that case too, Environment and Climate Change Canada
-  (geo.weather.gc.ca) for North America's radar. Radar and cloud requests
-  name the part of the globe on screen, which is not your phone's location.
+  served through Cloudflare; for the satellite clouds, NASA's Global Imagery
+  Browse Services (gibs.earthdata.nasa.gov) for the GOES satellites,
+  EUMETSAT (view.eumetsat.int) for the Meteosat satellites, and the Japan
+  Meteorological Agency (www.jma.go.jp) for Himawari; the Japan
+  Meteorological Agency again for Japan's radar if LibreWXR can't be
+  reached, and, in that case too, Environment and Climate Change Canada
+  (geo.weather.gc.ca) for North America's radar. Radar requests name the
+  part of the globe on screen, which is not your phone's location; cloud
+  requests always ask for the same whole-world pictures.
 - **The maps:** OpenFreeMap (tiles.openfreemap.org), which serves OpenStreetMap
   data, for the Basic map; and NOAA's National Centers for Environmental
   Information (gis.ngdc.noaa.gov) for the Relief map. Map requests name the
