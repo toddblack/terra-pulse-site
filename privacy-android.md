@@ -4,7 +4,7 @@ title: Strata Pulse for Android — Privacy Policy
 
 # Strata Pulse for Android — Privacy Policy
 
-*Last updated: 6 December 2026*
+*Last updated: 20 December 2026*
 
 Strata Pulse for Android is an app for exploring earthquakes alongside space
 weather and the Earth's magnetic field, on a 3D globe. It is built by Todd
@@ -24,10 +24,10 @@ Black. This policy covers the Android app.
 
 ## What the app stores
 
-Nothing of yours. The app keeps two small notes on the phone: which version's
-tour you last saw, and whether you allowed the 30-day earthquake download. It
-keeps no history or location. Your layer choices last only while the app is
-open. Android's web view may cache
+Nothing of yours. The app keeps three small notes on the phone: which version's
+tour you last saw, whether you allowed the 30-day earthquake download, and
+whether you have opened the donation panel. It keeps no history or location.
+Your layer choices last only while the app is open. Android's web view may cache
 downloaded map tiles and data files on the phone, as a browser does;
 clearing the app's storage or uninstalling it removes them.
 
@@ -92,10 +92,16 @@ and version. Their own privacy policies govern what they do with it.
   earthquake or volcano you opened, not your phone's location.
 
 Links you tap (a quake's USGS page, the maps' credits to OpenFreeMap,
-OpenMapTiles, OpenStreetMap and NOAA, Cesium's site, a volcano's page at the
+OpenMapTiles, OpenStreetMap and NOAA, a volcano's page at the
 Smithsonian, USGS volcano notices, and observatories' own camera pages,
 including USGS's YouTube channel, and Strata Pulse for Windows in the Microsoft
-Store) open in your browser, under that site's own policy.
+Store, and the donation page on Ko-fi) open in your browser, under that site's
+own policy.
+
+The 🍩 button is an optional donation that unlocks nothing. Its link opens
+Ko-fi (ko-fi.com) in your browser. Ko-fi and its payment providers take the
+payment under their own policies; the app never sees your payment details, or
+whether you donated.
 
 Google Play, which installs and updates the app, handles data under
 Google's own privacy policy.
