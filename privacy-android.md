@@ -4,7 +4,7 @@ title: Strata Pulse for Android — Privacy Policy
 
 # Strata Pulse for Android — Privacy Policy
 
-*Last updated: 20 December 2026*
+*Last updated: 26 December 2026*
 
 Strata Pulse for Android is an app for exploring earthquakes alongside space
 weather and the Earth's magnetic field, on a 3D globe. It is built by Todd
@@ -42,7 +42,8 @@ organisation's server, never through a server run by the developer. As with
 any web request, that server can see your **IP address** and the app's name
 and version. Their own privacy policies govern what they do with it.
 
-- **Earthquakes:** the U.S. Geological Survey (earthquake.usgs.gov).
+- **Earthquakes:** the U.S. Geological Survey (earthquake.usgs.gov) and the
+  European-Mediterranean Seismological Centre (www.seismicportal.eu).
 - **Space weather** (aurora, ionosphere, solar wind, the Dst index): NOAA's
   Space Weather Prediction Center (services.swpc.noaa.gov).
 - **The Kp index:** GFZ Helmholtz Centre for Geosciences (kp.gfz.de).
@@ -91,7 +92,7 @@ and version. Their own privacy policies govern what they do with it.
   (d1mv8zhcvry6x4.cloudfront.net). These requests carry the location of the
   earthquake or volcano you opened, not your phone's location.
 
-Links you tap (a quake's USGS page, the maps' credits to OpenFreeMap,
+Links you tap (a quake's USGS or EMSC page, the maps' credits to OpenFreeMap,
 OpenMapTiles, OpenStreetMap and NOAA, a volcano's page at the
 Smithsonian, USGS volcano notices, and observatories' own camera pages,
 including USGS's YouTube channel, and Strata Pulse for Windows in the Microsoft
